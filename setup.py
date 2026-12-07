@@ -1,4 +1,3 @@
-```python
 #!/usr/bin/env python3
 # setup.py — генератор проекта Respawn Station (Kotlin, Android) + GitHub Actions
 import os, stat
@@ -732,4 +731,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-```
