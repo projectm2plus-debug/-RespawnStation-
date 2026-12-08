@@ -10,7 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Generate Project Files
-        run: python3 setup.py
+        run: |
+          python3 setup.py
+          rm -rf app/src/main/res/mipmap-anydpi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
