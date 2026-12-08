@@ -13,6 +13,16 @@ jobs:
         run: |
           python3 setup.py
           rm -rf app/src/main/res/mipmap-anydpi
+          cat << 'EOF' >> app/build.gradle.kts
+
+          android.packaging.resources.excludes += setOf(
+              "META-INF/LICENSE.md",
+              "META-INF/LICENSE-notice.md",
+              "META-INF/NOTICE.md",
+              "META-INF/DEPENDENCIES",
+              "META-INF/*.kotlin_module"
+          )
+          EOF
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
